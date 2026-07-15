@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALPHA EMPIRE</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#000,#111,#2b0000);
+overflow:hidden;
+}
+
+body::before{
+content:"";
+position:absolute;
+width:300px;
+height:300px;
+background:gold;
+border-radius:50%;
+filter:blur(180px);
+opacity:.2;
+animation:move 8s infinite alternate;
+}
+
+@keyframes move{
+0%{transform:translate(-150px,-150px);}
+100%{transform:translate(150px,150px);}
+}
+
+.box{
+position:relative;
+z-index:2;
+text-align:center;
+padding:40px;
+border:2px solid gold;
+border-radius:20px;
+background:rgba(0,0,0,.6);
+box-shadow:0 0 30px gold;
+}
+
+h1{
+color:gold;
+font-size:48px;
+text-shadow:0 0 20px gold;
+margin-bottom:20px;
+}
+
+h2{
+color:white;
+font-size:28px;
+margin-bottom:10px;
+}
+
+h3{
+color: gold;
+font-size:22px;
+margin-bottom:10px;
+}
+
+p{
+color:white;
+font-size:18px;
+margin-bottom:30px;
+letter-spacing:2px;
+}
+
+button{
+padding:16px 40px;
+font-size:20px;
+font-weight:bold;
+border:none;
+border-radius:40px;
+background:gold;
+color:black;
+cursor:pointer;
+transition:.3s;
+box-shadow:0 0 20px gold;
+}
+
+button:hover{
+transform:scale(1.08);
+box-shadow:0 0 35px gold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>⛩️ ALPHA🍁EMPIRE ⛩️</h1>
+
+<h2>AGYI EGO EMPIRE KA PAPA</h2>
+
+<h2>ALPHA EMPIRE 👺</h2>
+
+<h3>🍁 ONE GANG • ONE LEGACY 🍁</h3>
+
+<p>RESPECT × POWER × BHAICHARA</p>
+
+<button onclick="window.location.href='leader.html'">
+ENTER THE EMPIRE
+</button>
+
+</div>
+
+</body>
+</html>
